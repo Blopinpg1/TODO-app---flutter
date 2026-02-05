@@ -5,14 +5,12 @@ A simple and elegant Flutter todo application for managing your daily tasks effi
 ## Features
 
 - ✅ Create, read, update, and delete todo items
-- 💾 Local data persistence using SQLite database
+- 💾 Local data persistence using  Hive box is the fundamental container used to store and organize data within the Hive local         NoSQL database. It operates like a single table in a traditional SQL database or a Map in Dart, using a key-value pair system. 
 - 🎨 Clean and intuitive user interface
 - 🚀 Cross-platform support (Android, iOS, macOS, Linux, Web)
 - ⚡ Fast and responsive performance
 
-## Screenshots
 
-[Add screenshots here]
 
 ## Project Structure
 
